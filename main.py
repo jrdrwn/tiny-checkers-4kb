@@ -1,4 +1,4 @@
-import json,os,sys
+import json,os
 from urllib.request import Request,urlopen
 U=os.environ['MAKEFUN_ENV_URL']
 def P(p,d):
@@ -67,7 +67,7 @@ def R(b,m,z):
  p,c=z;b[m[-1]]=0
  for j,q in c:b[j]=q
  b[m[0]]=p
-TT={};NN=[0];KL=[0]*64;NC=25000
+TT={};NN=[0];KL=[0]*64;NC=30000
 class A(Exception):pass
 def S(b,s,d,a,e,y):
  NN[0]+=1
